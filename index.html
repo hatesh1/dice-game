@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Dice Game</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="icon" type="image/x-icon" href="dice.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="bg-animation">
+        <i class="fa-solid fa-dice-one"></i>
+        <i class="fa-solid fa-dice-two"></i>
+        <i class="fa-solid fa-dice-three"></i>
+        <i class="fa-solid fa-dice-four"></i>
+        <i class="fa-solid fa-dice-five"></i>
+        <i class="fa-solid fa-dice-six"></i>
+        <i class="fa-solid fa-dice-one"></i>
+        <i class="fa-solid fa-dice-two"></i>
+        <i class="fa-solid fa-dice-three"></i>
+        <i class="fa-solid fa-dice-four"></i>
+    </div>
+
+
+    <div class="container">
+        <h1><i class="fa-solid fa-dice"></i> Dice Rolling Game</h1>
+
+        <div class="dice-container">
+            <div id="dice1" class="result"><i class="fa-solid fa-dice-one"></i></div>
+            <div id="dice2" class="result"><i class="fa-solid fa-dice-one"></i></div>
+        </div>
+
+        <div class="button-group">
+            <button onclick="roll(1)" class="btn">Roll Dice 1</button>
+            <button onclick="roll(2)" class="btn">Roll Dice 2</button>
+            <button onclick="roll('both')" class="btn btn-both">Roll Both</button>
+        </div>
+
+
+        <audio id="dice-audio" src="./dice.mp3"></audio>
+        <audio id="bg-music" src="./backgroundMusic.mp3" loop></audio>
+    </div>
+
+
+
+    <footer>
+        <p>Created with ❤️ by <b>Hatesh Lakhani</b></p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
